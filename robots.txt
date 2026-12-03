@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://songkouqi.xiaoliu666.top/sitemap.xml
